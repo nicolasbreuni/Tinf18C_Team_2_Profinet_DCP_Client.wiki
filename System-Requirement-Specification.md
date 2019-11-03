@@ -89,7 +89,7 @@ It can make a configuration request for a device over the API by making a patch-
 
 ## /LD30/ Backend
 The backend is handling all network activity and supplies the frontend with a list of devices. It also takes change requests when a new configuration for a device has to be made.
-The backend communicates with the local network as well as the frontend. It can be interacted with over the JSON-based REST API
+The backend communicates with the local network as well as the frontend. It can be interacted with the JSON-based REST API.
 
 ## /LD40/ Devices
 The devices
