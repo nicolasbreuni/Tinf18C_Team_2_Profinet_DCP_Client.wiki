@@ -5,7 +5,7 @@
 | 01.11.2019 | Jannik Schwarz | Created the Wiki-Page |
 | 03.11.2019 | Jannik Schwarz | Added use cases, the first issue of the product environment, product data |
 
-# Introducction
+# Introduction
 ## Product Environment
 
 The application consists of two large seperated modules. The frontend, which will display all the information to the user in a web browser. And the backend, which will feed information to the frontend. 
@@ -98,7 +98,7 @@ Dinge wie Usability, Effizienz, Maintance, Security, ...
 
 # References
 
-# Glossar
+# Glossary
 Angular -
 NodeJS -
 JSON -
