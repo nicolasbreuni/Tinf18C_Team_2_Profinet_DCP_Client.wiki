@@ -1,3 +1,24 @@
+# Table of contents
+- [Change log](#change-log)
+- [Introduction](#introduction)
+  * [Product Environment](#product-environment)
+  * [Use Cases](#use-cases)
+    + [<UC.001> Search Devices](#-uc001--search-devices)
+    + [<UC.002> Display detailed data of device](#-uc002--display-detailed-data-of-device)
+    + [<UC.003> Display Save changes to device configuration](#-uc003--display-save-changes-to-device-configuration)
+    + [The Use Case Diagram](#the-use-case-diagram)
+- [Product Requirements](#product-requirements)
+  * [/LF10/](#-lf10-)
+  * [/LF20/](#-lf20-)
+- [Product Data](#product-data)
+  * [/LD10/ User](#-ld10--user)
+  * [/LD20/ Frontend](#-ld20--frontend)
+  * [/LD30/ Backend](#-ld30--backend)
+  * [/LD40/ Devices](#-ld40--devices)
+- [Non-functional Requirements](#non-functional-requirements)
+- [References](#references)
+- [Glossary](#glossary)
+
 # Change log
 
 | Date  | Author | Comment |
