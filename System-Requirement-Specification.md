@@ -8,7 +8,7 @@
 # Introduction
 ## Product Environment
 
-The application consists of two large seperated modules. The frontend, which will display all the information to the user in a web browser. And the backend, which will feed information to the frontend. 
+The application consists of two large separated modules. The frontend, which will display all the information to the user in a web browser. And the backend, which will feed information to the frontend. 
 The frontend is created in Angular. It will rely on the API provided by the backend to display information about the individual Profinet-devices in the local network. 
 The backend of the application is a NodeJS server. It will provide a JSON-based REST API implementation maturity level 2.
 The application will be installed on Windows 10 machines with an installer. The installer guides you through the installation process.
@@ -80,15 +80,16 @@ This section describes the various data the application and its interfaces uses.
 ![Data Interfaces](https://user-images.githubusercontent.com/44731247/68089998-1e054e80-fe6f-11e9-9002-f7d1ceea6a5b.png)
 
 ## /LD10/ User
-The user provides the application with events, on which it can react. The only information the user generates is a new configuration for a device.
+The user provides the application with events, for the application to react. The only information the user generates is a new configuration for a device.
 
 ## /LD20/ Frontend
-The frontend supplies various buttons, like searching for devices or saving a new configuration. It responds to the User and handles all of the interaction. The frontend is dependent on a list of devices it receives from the backend and also makes API requests that data. 
-The data it receives is a list of JSON objects for the devices and can send a JSON object to the server in case of a new configuration.
+The frontend supplies various buttons, like searching for devices or saving a new configuration, it responds to the user and handles all of the interaction. The frontend is dependent on a list of devices it receives from the backend.
+The data it receives is a list of JSON objects. Each object resembles a device.
+It can make a configuration request for a device over the API by making a patch-request.
 
 ## /LD30/ Backend
 The backend is handling all network activity and supplies the frontend with a list of devices. It also takes change requests when a new configuration for a device has to be made.
-The backend communicates with the local network and also the frontend. It can be called over a JSON-based REST API
+The backend communicates with the local network as well as the frontend. It can be called over a JSON-based REST API
 
 ## /LD40/ Devices
 The devices
