@@ -76,7 +76,7 @@ Optional use cases are the configuration of devices from within the client ( <UC
 
 # Product Data
 
-![Data Interfaces](https://user-images.githubusercontent.com/44731247/68089998-1e054e80-fe6f-11e9-9002-f7d1ceea6a5b.png)
+![Data Interfaces](https://user-images.githubusercontent.com/44731247/68089998-1e054e80-fe6f-11e9-9002-f7d1ceea6a5b.png){:height="150%" width="50%"}
 
 ## /LD10/
 ## /LD20/
