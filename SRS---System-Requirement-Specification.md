@@ -75,11 +75,23 @@ Optional use cases are the configuration of devices from within the client ( <UC
 
 
 # Product Data
+This section describes the various data the application and its interfaces uses.
 
-![Data Interfaces](https://user-images.githubusercontent.com/44731247/68089998-1e054e80-fe6f-11e9-9002-f7d1ceea6a5b.png){:height="150%" width="50%"}
+![Data Interfaces](https://user-images.githubusercontent.com/44731247/68089998-1e054e80-fe6f-11e9-9002-f7d1ceea6a5b.png)
 
-## /LD10/
-## /LD20/
+## /LD10/ User
+The user provides the application with events, on which it can react. The only information the user generates is a new configuration for a device.
+
+## /LD20/ Frontend
+The frontend supplies various buttons, like searching for devices or saving a new configuration. It responds to the User and handles all of the interaction. The frontend is dependent on a list of devices it receives from the backend and also makes API requests that data. 
+The data it receives is a list of JSON objects for the devices and can send a JSON object to the server in case of a new configuration.
+
+## /LD30/ Backend
+The backend is handling all network activity and supplies the frontend with a list of devices. It also takes change requests when a new configuration for a device has to be made.
+The backend communicates with the local network and also the frontend. It can be called over a JSON-based REST API
+
+## /LD40/ Devices
+The devices
 
 # Non-functional Requirements
 Dinge wie Usability, Effizienz, Maintance, Security, ...
@@ -87,6 +99,8 @@ Dinge wie Usability, Effizienz, Maintance, Security, ...
 # References
 
 # Glossar
-Angular
-NodeJS
+Angular -
+NodeJS -
+JSON -
+REST API -
 
