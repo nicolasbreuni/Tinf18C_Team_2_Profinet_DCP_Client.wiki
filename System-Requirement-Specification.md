@@ -64,7 +64,7 @@ Optional use cases are the configuration of devices from within the client ( <UC
 | Involved Users | Angular Frontend, NodeJS Server |
 | Triggering Event | Selecting a device |
 
-### <UC.003> Display Save changes to device configuration
+### <UC.003> Save changes to device configuration
 
 | Descriptor | Description |
 | --- | --- | 
@@ -78,22 +78,30 @@ Optional use cases are the configuration of devices from within the client ( <UC
 ![The use case diagram](https://user-images.githubusercontent.com/44731247/68088551-a16b7380-fe60-11e9-90c8-033d8a3d322f.png)
 
 # Product Requirements
-## /LF10/
+## /LF10/ Searching Devices
 
-[GUI Ausschnitt mit beschreibung]
+![pre device search](https://user-images.githubusercontent.com/44731247/68133974-ae9c6700-ff21-11e9-936a-0ba2774dfb0f.jpeg)
+
+The magnifying glass icon shall send a request for all the devices in the network to the server to receive a list of all devices which will then be displayed.
+
+## /LF20/ Display detailed data of device
+
+![Detailed Info](https://user-images.githubusercontent.com/44731247/68133791-52d1de00-ff21-11e9-849c-670f5d3db819.jpeg)
+
+The device name will expand the view to show the information about the device.
+The pen next to the attributes allows for a change of that attribute.
 
 | Input field | Value Range |
 | --- | --- |
-| Searcch Device  | String with 0 to 50 letters |
+| Name  | String with 0 to 50 letters |
+| IP-Adress | String in IPv4-format " |
 
-## /LF20/
+## /LF30/ Save changes to device configuration
 
-[GUI Ausschnitt mit beschreibung]
+![successful change](https://user-images.githubusercontent.com/44731247/68133824-5f563680-ff21-11e9-96a1-b759af07f5bc.jpeg)
 
-| Input field | Value Range |
-| --- | --- |
-| Searcch Device  | String with 0 to 50 letters |
-
+Clicking the floppy-icon shall save the current configuration of that device by sending the information to the backend allowing it to apply the changes.
+An additional info box will appear, notifying the user whether or not the changes were successful.
 
 # Product Data
 This section describes the various data the application and its interfaces uses.
@@ -113,16 +121,24 @@ The backend is handling all network activity and supplies the frontend with a li
 The backend communicates with the local network as well as the frontend. It can be interacted with the JSON-based REST API.
 
 ## /LD40/ Devices
-The devices
+The devices have their information stored locally which can be rewritten and read by the server.
 
 # Non-functional Requirements
 Dinge wie Usability, Effizienz, Maintance, Security, ...
 
 # References
+## General Information about Profinet:
+- https://us.profinet.com/technology/profinet
+- https://profinetuniversity.com
+
+## Communication with Profinet devices
+- https://github.com/Eiwanger/profinet_scanner_prototype/blob/master/SendPacket/ReadMe.txt
 
 # Glossary
-Angular -
-NodeJS -
-JSON -
-REST API -
+- Angular: A programming language primarly used to develop a fast, responsive and platform indipendent website
 
+- NodeJS: A server-side JavaScript runtime for network applications
+
+- JSON: JavaScript Object Notation
+
+- API: Application Program Interface
