@@ -95,11 +95,11 @@ The pen next to the attributes allows for a change of that attribute.
 | Input field | Value Range |
 | --- | --- |
 | Name  | String with 0 to 50 letters |
-| IP-Adress | String in IPv4-format " |
+| IP-Adress | String in IPv4-format "xxx.xxx.xxx.xxx" |
 
 ## /LF30/ Save changes to device configuration
 
-![successful change](https://user-images.githubusercontent.com/44731247/68133824-5f563680-ff21-11e9-96a1-b759af07f5bc.jpeg)
+![successful change](https://user-images.githubusercontent.com/44731247/68145447-178dda00-ff36-11e9-98ed-ef95fe61bc65.jpeg)
 
 Clicking the floppy-icon shall save the current configuration of that device by sending the information to the backend allowing it to apply the changes.
 An additional info box will appear, notifying the user whether or not the changes were successful.
