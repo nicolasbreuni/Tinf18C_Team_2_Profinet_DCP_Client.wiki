@@ -25,6 +25,7 @@
 | --- | --- | --- |
 | 01.11.2019 | Jannik Schwarz | Created the Wiki-Page |
 | 03.11.2019 | Jannik Schwarz | Added use cases, the first issue of the product environment, product data |
+| 04.11.2019 | Jannik Schwarz | Added Product Requirements |
 
 # Introduction
 ## Product Environment
