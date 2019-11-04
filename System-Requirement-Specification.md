@@ -26,6 +26,7 @@
 | 01.11.2019 | Jannik Schwarz | Created the Wiki-Page |
 | 03.11.2019 | Jannik Schwarz | Added use cases, the first issue of the product environment, product data |
 | 04.11.2019 | Jannik Schwarz | Added Product Requirements |
+| 04.11.2019 | Sinan Yurttadur | Added non-functional requirements |
 
 # Introduction
 ## Product Environment
@@ -125,7 +126,31 @@ The backend communicates with the local network as well as the frontend. It can 
 The devices have their information stored locally which can be rewritten and read by the server.
 
 # Non-functional Requirements
-Dinge wie Usability, Effizienz, Maintance, Security, ...
+Usability:
+Die Software muss den Anforderungen der Zielgruppe entsprechen.
+Folgende Kriterien wurden im Laufe der Recherche als wichtig empfunden:
+- UX Design
+- Bedienbarkeit
+- Einfachheit
+- Konfiguration und Einstellungsmöglichkeiten
+- Hilfeanzeige
+Die Software wird nach den Standard der UNIX-Apps konzipiert und mit den gegebenen Anforderungen für Angular und Typscript ausgearbeitet.
+
+Efficiency:
+Die Kommunikation der Schnittstellen sollte aufgrund der Nutzerfreundlichkeit nicht länger als 0,2 Sekunden benötigen. Außerdem sollte die Serveranfrage über die internen Speicher stattfinden.
+
+Maintenance:
+Es soll sich im ersten Schritt über eine Protyp Entwicklung handeln. Das heißt, es sollen Veränderungen mit einkalkuliert werden.
+Es können Anpassungen in der Funktionsweise sowie im Design gefordert werden. Außerdem ist es möglich, den Workflow zu verändern. Dieser muss nach den Test festgestellt werden.
+
+Security:
+Die Daten sind im Firmeninternen Server hinterlegt und auf Zugriff von Dritten und Personen ohne Zugriffsrechte geschützt. Somit ist die Funktionsweise gewährleistet.
+Es können Änderungen nur vom Admin getroffen werden.
+
+Regulatory:
+Das Produkt muss keine gesetzlichen Anforderungen erfüllen.
+
+Änderungen vorbehalten.
 
 # References
 ## General Information about Profinet:
