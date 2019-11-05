@@ -140,7 +140,7 @@ Efficiency:
 Die Kommunikation der Schnittstellen sollte aufgrund der Nutzerfreundlichkeit nicht länger als 0,2 Sekunden benötigen. Außerdem sollte die Serveranfrage über die internen Speicher stattfinden.
 
 Maintenance:
-Es soll sich im ersten Schritt über eine Protyp Entwicklung handeln. Das heißt, es sollen Veränderungen mit einkalkuliert werden.
+Es soll sich im ersten Schritt über eine Prototyp Entwicklung handeln. Das heißt, es sollen Veränderungen mit einkalkuliert werden.
 Es können Anpassungen in der Funktionsweise sowie im Design gefordert werden. Außerdem ist es möglich, den Workflow zu verändern. Dieser muss nach den Test festgestellt werden.
 
 Security:
