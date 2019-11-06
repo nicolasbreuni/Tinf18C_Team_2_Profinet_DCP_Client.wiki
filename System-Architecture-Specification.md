@@ -1,5 +1,48 @@
+# Table of contents
+- [Change log](#change-log)
+- [Introduction](#introduction)
+  * [Glossary](#glossary)
+- [System Overview](#system-overview)
+  * [System environment](#system-environment)
+  * [Hardware environment](#hardware-environment)
+  * [Software environment](#software-environment)
+- [Architectural Concept](#architectural-concept)
+  * [Quality](#quality)
+    + [Efficiency](#efficiency)
+    + [Portability](#portability)
+    + [Reliability](#reliability)
+    + [Usability](#usability)
+  * [Architectural Model](#architectural-model)
+- [Systemdesign](#systemdesign)
+- [Subsystemspecification](#subsystemspecification)
+  * [<MOD-ID 1> DataHandler](#-mod-id-1--datahandler)
+  * [<MOD-ID 2> StorageHandler](#-mod-id-2--storagehandler)
+  * [<MOD-ID 3> API-Caller](#-mod-id-3--api-caller)
+  * [<MOD-ID 4> API_Handler](#-mod-id-4--api-handler)
+  * [<MOD-ID 5> DataValidator](#-mod-id-5--datavalidator)
+  * [<MOD-ID 6> NetworkConnector](#-mod-id-6--networkconnector)
+- [Technical Concepts](#technical-concepts)
+  * [User Interface and ergonomy](#user-interface-and-ergonomy)
+  * [Data Validation](#data-validation)
+  * [Configurability](#configurability)
+  * [Internationalisation](#internationalisation)
+  * [Testability](#testability)
+  * [Scalability](#scalability)
+  * [Availibility](#availibility)
+
+# Change log
+| Date | Author | Notes |
+| --- | --- | --- |
+| 03.11.2019 | Jannik Schwarz | Created the document and added the system overview, architectural concept |
+| 04.11.2019 | Noah Bross | Added system design and systemspecification |
+| 06.11.2019 | Nicolas Breuninger, Marvin Sonntag, Rene Scholz | Added technical concepts |
+
 # Introduction
 ## Glossary
+- API: Application Programming Interface 
+- JSON: JavaScript Object Notation
+- NodeJS: Programming language for server-side JavaScript
+- Angular: Frontend programming language
 
 # System Overview 
 ## System environment
@@ -8,7 +51,7 @@ The application is not dependent on other applications in the environment as it 
 ## Hardware environment
 Expected is a Profinet-network. That means the application is running on a machine which is in a network with profinet devices.
 
-## Softwareumgebung
+## Software environment
 The application is platform indipendent, though it will be developed with Windows 10 in mind. NodeJS and Angular are required.
 
 # Architectural Concept
@@ -36,7 +79,7 @@ The layered model as chosen to display the system architecture because it gives 
 
 # Subsystemspecification
 
-## <MOD-ID 1>: <DataHandler>
+## <MOD-ID 1> DataHandler
 
 | Descriptor | Description |
 | --- | --- |
@@ -45,7 +88,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | GUI-Components |
 | external data | API-Caller information |
 
-## <MOD-ID 2>: <StorageHandler>
+## <MOD-ID 2> StorageHandler
 
 | Descriptor | Description |
 | --- | --- |
@@ -54,7 +97,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Accessed by | DataHandler |
 | external data | API-Caller information |
 
-## <MOD-ID 3>: <API-Caller>
+## <MOD-ID 3> API-Caller
 
 | Descriptor | Description |
 | --- | --- |
@@ -63,7 +106,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | DataHandler, API_Handler |
 | external data | API_Handler, DataHandler |
 
-## <MOD-ID 4>: <API_Handler>
+## <MOD-ID 4> API_Handler
 
 | Descriptor | Description |
 | --- | --- |
@@ -72,7 +115,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | HTTP-Requests |
 | external data | NetworkConnector, API_Caller |
 
-## <MOD-ID 5>: <DataValidator>
+## <MOD-ID 5> DataValidator 
 
 | Descriptor | Description |
 | --- | --- |
@@ -81,7 +124,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | API_Handler |
 | external data | API_Handler |
 
-## <MOD-ID 6>: <NetworkConnector>
+## <MOD-ID 6> NetworkConnector
 
 | Descriptor | Description |
 | --- | --- |
@@ -102,11 +145,11 @@ For every entry there will be a type and validity test. The type test will find 
 The backend will be configurable with a config file. The IP-adress of the Profinet-System can be configured.
 The frontend will be configurable when compiling. Then a IP or hostname can be set to connect to the backend.
 
-## Parallelisation
 ## Internationalisation
 Angular, the frontend framework, allows for support of internationalisation. With translation tables it is possible to use many different languages. 
 
 ## Testability
+With modularity in mind everything can be tested with unit-tests. That should garuantee the correctness of the application
 
 ## Scalability
 With containerisation our frontend and backend services can potentially be replicated indefinetly. Thusly the services could scale to near infinity, if the resources are given. So the only bottleneck visible at the moment is the Profinet-Bus.
@@ -114,6 +157,3 @@ With containerisation our frontend and backend services can potentially be repli
 ## Availibility
 Our services can be deployed on various servers and with help of load balancers grant a very high availibility.
 The only reasons the availibility might get worse are a black out, taking out the Profinet-sytem, or a hardware defect.
-
-# Referenzen 
-# Anhang
