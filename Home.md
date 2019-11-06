@@ -1,1 +1,11 @@
-Welcome to the dcp-client-profinet wiki!
+# Welcome to the dcp-client-profinet wiki!
+
+## [CRS](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/CRS/TINF18C_CRS_Profinet_Team_2_1v0.pdf)
+
+## [BC](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/BC/TINF18C_BC_Profinet_Team_2_1v0.pdf)
+
+## [PM](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/PM/TINF18C_PM_Profinet_Team_2_1v0.pdf)
+
+## [SRS](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/System-Requirement-Specification)
+
+## [SAS](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/System-Architecture-Specification)
