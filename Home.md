@@ -9,3 +9,5 @@
 ## [SRS](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/System-Requirement-Specification)
 
 ## [SAS](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/System-Architecture-Specification)
+
+## [Manual](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/Manual)
