@@ -75,7 +75,7 @@ The layered model as chosen to display the system architecture because it gives 
 
 # Systemdesign 
 ![Klassendiagramm](https://user-images.githubusercontent.com/44731247/79374599-b859da00-7f57-11ea-9242-3d607b6c4241.png)
-
+<img src="https://user-images.githubusercontent.com/44731247/79374599-b859da00-7f57-11ea-9242-3d607b6c4241.png" width="200" height="400" />
 
 # Subsystemspecification
 
