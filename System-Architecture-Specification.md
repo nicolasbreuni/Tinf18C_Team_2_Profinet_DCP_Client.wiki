@@ -100,7 +100,7 @@ The layered model as chosen to display the system architecture because it gives 
 
 | Descriptor | Description |
 | --- | --- |
-| System requirements covered | - |
+| System requirements covered | -- |
 | Usage | Used to observe the network to update the UI once a change occurs. Fetches data from backend with HttpClientModule methods. |
 | Access | AppComponent |
 | external data | Network-data from the NetworkService-module. |
