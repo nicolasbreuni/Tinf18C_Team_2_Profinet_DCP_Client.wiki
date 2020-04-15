@@ -74,39 +74,48 @@ The application is platform indipendent, though it will be developed with Window
 The layered model as chosen to display the system architecture because it gives a clear overview over the topology of requests. The client sends requests to the server. The server then either communicates with the network it is in and waits for responding devices before responding itself, or responds to the request directly with already gathered information.
 
 # Systemdesign 
-![Klassendiagramm](https://user-images.githubusercontent.com/44731247/68320234-df1a0780-00bf-11ea-8823-86f396dab009.png)
+![Klassendiagramm](https://user-images.githubusercontent.com/44731247/79372086-bc84f800-7f55-11ea-865e-ca33856ae648.png)
 
 
 # Subsystemspecification
 
-## <MOD-ID 1> DataHandler
+## <MOD-ID 1> AppComponent
 
 | Descriptor | Description |
 | --- | --- |
 | System requirements covered | LF10, LF20 |
-| Usage | Gives validated data to the UI and checks for user input and stores retrieved data by the API-Caller as to not use the API everytime a button is clicked, but instead use once retrieved data |
+| Usage | Gives validated data to the UI and checks for user input and stores retrieved data by the API-Caller to allow future look up of data |
 | Access | GUI-Components |
-| external data | API-Caller information |
+| external data | Networks from the NetworkService-module |
 
 ## <MOD-ID 2> StorageHandler
 
 | Descriptor | Description |
 | --- | --- |
 | System requirements covered | -- |
-| Usage | stores data retrieved by the API-Caller |
-| Accessed by | DataHandler |
-| external data | API-Caller information |
+| Usage | Stores network data. |
+| Accessed by | AppComponent |
+| external data | Network-data from the NetworkService-module. |
 
-## <MOD-ID 3> API-Caller
+## <MOD-ID 3> NetworkService
+
+| Descriptor | Description |
+| --- | --- |
+| System requirements covered | - |
+| Usage | Used to observe the network to update the UI once a change occurs. Fetches data from backend with HttpClientModule methods. |
+| Access | AppComponent |
+| external data | Network-data from the NetworkService-module. |
+
+## <MOD-ID 4> HttpClientModule
 
 | Descriptor | Description |
 | --- | --- |
 | System requirements covered | LF10, LF20, LF30 |
 | Usage | Sends and receives data from and to the frontend and backend |
-| Access | DataHandler, API_Handler |
-| external data | API_Handler, DataHandler |
+| Access | NetworkService, API_Handler |
+| external data | API_Handler, NetworkService |
 
-## <MOD-ID 4> API_Handler
+## <MOD-ID 5> API_Handler
 
 | Descriptor | Description |
 | --- | --- |
@@ -115,7 +124,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | HTTP-Requests |
 | external data | NetworkConnector, API_Caller |
 
-## <MOD-ID 5> DataValidator 
+## <MOD-ID 6> DataValidator 
 
 | Descriptor | Description |
 | --- | --- |
@@ -124,7 +133,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | API_Handler |
 | external data | API_Handler |
 
-## <MOD-ID 6> NetworkConnector
+## <MOD-ID 7> NetworkConnector
 
 | Descriptor | Description |
 | --- | --- |
