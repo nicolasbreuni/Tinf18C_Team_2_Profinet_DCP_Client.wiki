@@ -37,6 +37,7 @@
 | 03.11.2019 | Jannik Schwarz | Created the document and added the system overview, architectural concept |
 | 04.11.2019 | Noah Bross | Added system design and systemspecification |
 | 06.11.2019 | Nicolas Breuninger, Marvin Sonntag, Rene Scholz | Added technical concepts |
+| 15.04.2020 | Jannik Schwarz, Nicolas Breuninger | Updated the UI part of the system design |
 
 # Introduction
 ## Glossary
