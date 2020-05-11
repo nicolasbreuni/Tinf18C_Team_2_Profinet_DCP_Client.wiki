@@ -76,7 +76,7 @@ The application is platform indipendent, though it will be developed with Window
 The layered model as chosen to display the system architecture because it gives a clear overview over the topology of requests. The client sends requests to the server. The server then either communicates with the network it is in and waits for responding devices before responding itself, or responds to the request directly with already gathered information.
 
 # Systemdesign 
-![Klassendiagramm](https://user-images.githubusercontent.com/44731247/81552959-aa477f80-9384-11ea-87c8-0b6475227891.png)
+![Klassendiagramm](https://user-images.githubusercontent.com/44731247/81585976-2f4a8d00-93b5-11ea-9186-2c04e4a71a9d.png)
 
 # Subsystemspecification
 
