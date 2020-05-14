@@ -10,12 +10,14 @@
 
 ## [SAS](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/System-Architecture-Specification)
 
+## [MODs](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/MODs)
+
 ## [Manual](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/Manual)
 
-## STP fehlt noch
+## [STP](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/STP)
 
-## STRs fehlt noch
+## [STRs](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/STRs)
 
-## Manual
+## [Manual](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/Manual)
 
 ## [ReadMe](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/README.md)
