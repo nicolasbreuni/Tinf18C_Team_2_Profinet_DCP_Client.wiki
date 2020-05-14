@@ -5,7 +5,7 @@
   * [Use Cases](#use-cases)
     + [<UC.001> Search Devices](#-uc001--search-devices)
     + [<UC.002> Display detailed data of device](#-uc002--display-detailed-data-of-device)
-    + [<UC.003> Display Save changes to device configuration](#-uc003--display-save-changes-to-device-configuration)
+    + [<UC.003> Save changes to device configuration](#-uc003--display-save-changes-to-device-configuration)
     + [The Use Case Diagram](#the-use-case-diagram)
 - [Product Requirements](#product-requirements)
   * [/LF10/](#-lf10-)
