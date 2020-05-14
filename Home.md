@@ -27,6 +27,8 @@ Our System Test Plan.
 ## [STRs](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/STRs)
 The directory with all the System Test Reports.
 
+## [MeetingMinutes](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MeetingMinutes/TINF18C_MeetingMinutes_Profinet_Team_2.pdf)
+
 ## [Manual](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/wiki/Manual)
 The Manual of our application.
 
