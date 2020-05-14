@@ -8,7 +8,7 @@ The Costumer Requirement Sheet.
 
 ## [BC](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/BC/TINF18C_BC_Profinet_Team_2_1v0.pdf)
 Our Business Case.
-
+Created by Sinan Yurttadur
 ## [PM](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/PM/TINF18C_PM_Profinet_Team_2_1v0.pdf)
 Our Project Management.
 
