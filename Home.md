@@ -21,7 +21,7 @@ Our System Architecture Specification.
 ## [MODs](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/MODs)
 The directory with all the MODs. A MOD is a module documentation.
 
-## [STP](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/STP)
+## [STP](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/STP/TINF18C_STP_Projektname_Team_2.pdf)
 Our System Test Plan.
 
 ## [STRs](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master/PROJECT/STRs)
