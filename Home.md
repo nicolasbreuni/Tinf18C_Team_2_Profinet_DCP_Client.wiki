@@ -14,8 +14,8 @@
 
 ## STP fehlt noch
 
-## STR fehlt noch
+## STRs fehlt noch
 
-## Manual fehlt noch
+## Manual
 
-## [ReadMe](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/tree/master)
+## [ReadMe](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/README.md)
