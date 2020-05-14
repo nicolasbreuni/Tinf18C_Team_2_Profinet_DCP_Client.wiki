@@ -87,7 +87,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Usage | Gives validated data to the UI and checks for user input and stores retrieved data by the API-Caller to allow future look up of data |
 | Access | GUI-Components |
 | external data | Networks from the NetworkService-module |
-| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Frontend_GUI_Team_2.pdf) |
+| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_1_Frontend_GUI_Team_2.pdf) |
 
 ## <MOD-ID 2> NetworkService
 
@@ -97,7 +97,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Usage | Used to store the network data. It also holds the data which is displayed in the GUI. Additionally it handles the communication between front- and backend. |
 | Access | AppComponent |
 | external data | API-data from requests to backend. |
-| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Frontend_NetworkService_Team_2.pdf) |
+| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_2_Frontend_NetworkService_Team_2.pdf) |
 
 ## <MOD-ID 3> API
 
@@ -107,7 +107,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Usage | Sends and receives data about the current network. It is the connecting layer of front- and backend. |
 | Access | NetworkService, ChangeRequest, NetworkScanner |
 | external data | NetworkScanner, NetworkService |
-| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Backend_API_Team_2.pdf) |
+| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_3_Backend_API_Team_2.pdf) |
 
 ## <MOD-ID 4> ChangeRequest
 
@@ -117,7 +117,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Usage | This module changes the information of a device in this network. |
 | Access | local network |
 | external data | API (change request data) |
-| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Backend_ChangeRequest_Team_2.pdf) |
+| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_4_Backend_ChangeRequest_Team_2.pdf) |
 
 ## <MOD-ID 5> NetworkScanner
 
@@ -127,7 +127,7 @@ The layered model as chosen to display the system architecture because it gives 
 | Usage | This module scans the local network for profinet-devices. |
 | Access | |
 | external data | local network |
-| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Backend_NetworkScanner_Team_2.pdf) |
+| MOD | [here](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_5_Backend_NetworkScanner_Team_2.pdf) |
 
 # Technical Concepts
 ## User Interface and ergonomy
