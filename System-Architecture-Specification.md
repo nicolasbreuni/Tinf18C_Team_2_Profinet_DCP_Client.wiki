@@ -38,6 +38,7 @@
 | 04.11.2019 | Noah Bross | Added system design and systemspecification |
 | 06.11.2019 | Nicolas Breuninger, Marvin Sonntag, Rene Scholz | Added technical concepts |
 | 15.04.2020 | Jannik Schwarz, Nicolas Breuninger | Updated the UI part of the system design |
+| 14.05.2020 | Jannik Schwarz| Updated the module descriptions and specifications |
 
 # Introduction
 ## Glossary
@@ -76,11 +77,12 @@ The application is platform indipendent, though it will be developed with Window
 The layered model as chosen to display the system architecture because it gives a clear overview over the topology of requests. The client sends requests to the server. The server then either communicates with the network it is in and waits for responding devices before responding itself, or responds to the request directly with already gathered information.
 
 # Systemdesign 
-![Klassendiagramm](https://user-images.githubusercontent.com/44731247/81585976-2f4a8d00-93b5-11ea-9186-2c04e4a71a9d.png)
+![Klassendiagramm](https://user-images.githubusercontent.com/44731247/81932337-f34d3d00-95eb-11ea-832c-e545aa7b67c5.png)
+
 
 # Subsystemspecification
 
-## <MOD-ID 1> AppComponent
+## <MOD-ID 1> [GUI](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Frontend_GUI_Team_2.pdf)
 
 | Descriptor | Description |
 | --- | --- |
@@ -89,59 +91,41 @@ The layered model as chosen to display the system architecture because it gives 
 | Access | GUI-Components |
 | external data | Networks from the NetworkService-module |
 
-## <MOD-ID 2> StorageHandler
+## <MOD-ID 2> [NetworkService](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Frontend_NetworkService_Team_2.pdf)
 
 | Descriptor | Description |
 | --- | --- |
-| System requirements covered | -- |
-| Usage | Stores network data. |
-| Accessed by | AppComponent |
-| external data | Network-data from the NetworkService-module. |
-
-## <MOD-ID 3> NetworkService
-
-| Descriptor | Description |
-| --- | --- |
-| System requirements covered | -- |
-| Usage | Used to observe the network to update the UI once a change occurs. Fetches data from backend with HttpClientModule methods. |
+| System requirements covered | LF10, LF20 |
+| Usage | Used to store the network data. It also holds the data which is displayed in the GUI. Additionally it handles the communication between front- and backend. |
 | Access | AppComponent |
-| external data | Network-data from the NetworkService-module. |
+| external data | API-data from requests to backend. |
 
-## <MOD-ID 4> HttpClientModule
-
-| Descriptor | Description |
-| --- | --- |
-| System requirements covered | LF10, LF20, LF30 |
-| Usage | Sends and receives data from and to the frontend and backend |
-| Access | NetworkService, API_Handler |
-| external data | API_Handler, NetworkService |
-
-## <MOD-ID 5> API_Handler
+## <MOD-ID 3> [API](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Backend_API_Team_2.pdf)
 
 | Descriptor | Description |
 | --- | --- |
-| System requirements covered | -- |
-| Usage | Receives and answers API-calls from the frontend |
-| Access | HTTP-Requests |
-| external data | NetworkConnector, API_Caller |
+| System requirements covered | LF10, LF20 |
+| Usage | Sends and receives data about the current network. It is the connecting layer of front- and backend. |
+| Access | NetworkService, ChangeRequest, NetworkScanner |
+| external data | NetworkScanner, NetworkService |
 
-## <MOD-ID 6> DataValidator 
+## <MOD-ID 4> [ChangeRequest](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Backend_ChangeRequest_Team_2.pdf)
 
 | Descriptor | Description |
 | --- | --- |
 | System requirements covered | LF20 |
-| Usage | Validates the data of devices |
-| Access | API_Handler |
-| external data | API_Handler |
+| Usage | This module changes the information of a device in this network. |
+| Access | local network |
+| external data | API (change request data) |
 
-## <MOD-ID 7> NetworkConnector
+## <MOD-ID 5> [NetworkScanner](https://github.com/nicolasbreuni/Tinf18C_Team_2_Profinet_DCP_Client/blob/master/PROJECT/MODs/TINF18C_MOD_Backend_NetworkScanner_Team_2.pdf)
 
 | Descriptor | Description |
 | --- | --- |
-| System requirements covered | LF10, LF30 |
-| Usage | Finds all devices in the network and communicates with them |
-| Access | API_Handler |
-| external data | API_Handler information, only when reconfiguring a device |
+| System requirements covered | LF10 |
+| Usage | This module scans the local network for profinet-devices. |
+| Access | |
+| external data | local network |
 
 # Technical Concepts
 ## User Interface and ergonomy
